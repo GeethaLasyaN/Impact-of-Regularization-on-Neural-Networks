@@ -82,6 +82,10 @@ The following results were obtained from the experiment:
 | Dropout | 85.42% | 82.82% | 82.82% | 2.60% |
 | Early Stopping | 88.88% | 79.42% | 81.40% | 9.46% |
 
+### Learning Curves
+
+![Regularization Experiment Results](regularization_results.png)
+
 ## Key Observations
 
 1. **No Regularization:** Achieved high training accuracy but showed a large training-validation gap, indicating overfitting.
